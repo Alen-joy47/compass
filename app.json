@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Compass",
+    "slug": "compass",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Compass needs your location to calculate distance and bearing to your saved destination.",
+        "NSMotionUsageDescription": "Compass uses motion sensors to determine your heading direction."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#090807",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "HIGH_SAMPLING_RATE_SENSORS"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Compass needs your location to calculate distance and bearing to your saved destination."
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Compass uses motion sensors to determine your heading direction."
+        }
+      ]
+    ]
+  }
+}
